@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/action_1"
+        android:title="Item 1"
+        android:icon="@drawable/outline_account_balance_24"
+        app:showAsAction="ifRoom"/>
+    <item
+        android:id="@+id/action_2"
+        android:title="Item 2"
+        android:icon="@drawable/outline_alarm_add_24"
+        app:showAsAction="ifRoom"/>
+    <item
+        android:id="@+id/action_3"
+        android:title="Item 3"
+        android:icon="@drawable/outline_alternate_email_24"
+        app:showAsAction="ifRoom"/>
+    <item
+        android:id="@+id/action_4"
+        android:title="Item 4"
+        app:showAsAction="ifRoom"/>
+</menu>
